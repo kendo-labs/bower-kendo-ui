@@ -1,6 +1,6 @@
 {
   "name": "kendo-ui",
-  "version": "2026.3.1015",
+  "version": "2026.4.1111+Official",
   "dependencies": {
     "jquery": ">=1.9.1 <4"
   },
